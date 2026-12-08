@@ -161,3 +161,4 @@
 ## Next patch
 
 - Migration review minors: see `_lots/migration-reviews/w14-gladys-ecotracker-r1.md`.
+- 2026-12-08 — Logo: permitted; https://everhome.cloud/de/impressum only a general copyright clause (no clause on logos or marks); logo = https://everhome.cloud/res/img/everhome.svg (site header logo); holder everHome GmbH read in the imprint (the maker of the EcoTracker).

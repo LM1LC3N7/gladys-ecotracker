@@ -146,3 +146,5 @@ up to 5 minutes), reader asking to wait (HTTP 429 or 5xx: reads paused from
 1 minute to 6 hours, kept across a restart), index held back, old values. To
 look at the reader yourself, open `http://<address>/v1/json` in a browser on
 the same network.
+
+everHome and its logo are trademarks of everHome GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by everHome GmbH.

@@ -153,3 +153,5 @@ jusqu'à 5 minutes), lecteur qui demande d'attendre (HTTP 429 ou 5xx :
 lectures en pause de 1 minute à 6 heures, gardée après un redémarrage),
 index retenu, valeurs anciennes. Pour regarder le lecteur vous-même, ouvrez
 `http://<adresse>/v1/json` dans un navigateur sur le même réseau.
+
+everHome et son logo sont des marques de everHome GmbH. Cette intégration est non officielle, sans lien avec everHome GmbH ni approuvée par everHome GmbH.

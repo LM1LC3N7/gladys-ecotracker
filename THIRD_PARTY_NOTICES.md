@@ -94,3 +94,5 @@ the sibling integrations
 [gladys-iskra](https://github.com/LM1LC3N7/gladys-iskra) and
 [gladys-autarco](https://github.com/LM1LC3N7/gladys-autarco), same project,
 Apache-2.0.
+
+everHome and its logo are trademarks of everHome GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by everHome GmbH.
